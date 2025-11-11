@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .animation-delay-2000 {
+        animation-delay: 2s;
+    }
+
+    .animation-delay-4000 {
+        animation-delay: 4s;
+    }
+
+    @keyframes shimmer {
+        0% {
+            transform: translateX(-100%) skewX(-12deg);
+        }
+        100% {
+            transform: translateX(200%) skewX(-12deg);
+        }
+    }
+
+    .animate-shimmer {
+        animation: shimmer 1.5s ease-in-out;
+    }
+}
